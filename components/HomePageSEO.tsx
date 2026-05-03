@@ -5,7 +5,7 @@ const HomePageSEO: React.FC = () => {
   const organizationSchema = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: 'Scale With Teddy',
+    name: 'APEX ALPHA AI',
     description: 'Helping expert consultants and agencies scale past $50k/mo with data-driven LinkedIn systems.',
     url: 'https://scalewithteddy.com',
     logo: 'https://scalewithteddy.com/Logo/1.png',
@@ -22,7 +22,7 @@ const HomePageSEO: React.FC = () => {
   const websiteSchema = {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: 'Scale With Teddy',
+    name: 'APEX ALPHA AI',
     url: 'https://scalewithteddy.com',
     potentialAction: {
       '@type': 'SearchAction',

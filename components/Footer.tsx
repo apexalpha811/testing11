@@ -7,11 +7,12 @@ const Footer: React.FC = () => {
         <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
           <div className="space-y-6">
             <div className="flex items-center gap-3">
-              <img
-                src="Logo/1.png"
-                alt="Logo"
-                className="h-8 w-auto"
-              />
+              <div className="flex flex-col items-center gap-2 text-xl font-bold tracking-widest uppercase text-white">
+                <div>
+                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400">APEX</span> ALPHA AI
+                </div>
+                <img src="Logo/apex-logo.png" alt="APEX ALPHA AI Logo" className="h-[2em] w-auto object-contain" />
+              </div>
             </div>
             <p className="text-gray-400 max-w-sm">
               Helping expert consultants and agencies scale past $50k/mo with data-driven LinkedIn systems.

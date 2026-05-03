@@ -103,11 +103,12 @@ const Hero: React.FC = () => {
 
       {/* Logo */}
       <div className="mb-20 relative z-10 mt-4">
-        <img
-          src="Logo/1.png"
-          alt="Logo"
-          className="h-8 md:h-10 w-auto"
-        />
+        <div className="flex flex-col items-center gap-2 text-2xl md:text-3xl font-bold tracking-widest uppercase text-white">
+          <div>
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400">APEX</span> ALPHA AI
+          </div>
+          <img src="Logo/apex-logo.png" alt="APEX ALPHA AI Logo" className="h-[2em] w-auto object-contain" />
+        </div>
       </div>
 
       {/* Headlines */}
